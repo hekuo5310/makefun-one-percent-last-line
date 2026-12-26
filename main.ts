@@ -1,5 +1,5 @@
 // Tell The Charger — submission for u-luna-dev-one-percent-one-last-line-5ede3de4.
-// A phone on its final percent, dictating a farewell in one breath.
+// A phone on its final percent, dictating its farewell in a single breath.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
