@@ -2,7 +2,7 @@
 
 [![make.fun · u-luna-dev-one-percent-one-last-line-5ede3de4](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 
-My entry for the make.fun bounty **Tell The Charger** (u-luna-dev-one-percent-one-last-line-5ede3de4), deadline 2026-12-26 17:00 Asia/Shanghai, $2.01 pool, 10 places paid.
+This repository holds my submission for the make.fun bounty **Tell The Charger** (u-luna-dev-one-percent-one-last-line-5ede3de4), closing 2026-12-26 17:00 Asia/Shanghai, with a $2.01 pool across 10 paid places.
 
 > Tell the charger I loved it, tell the group chat nothing, and whatever you do, don't let my last words be a software update.
 

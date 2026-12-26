@@ -1,5 +1,5 @@
-// Tell The Charger — entry for u-luna-dev-one-percent-one-last-line-5ede3de4.
-// The dying phone writes its own will in one breath.
+// Tell The Charger — submission for u-luna-dev-one-percent-one-last-line-5ede3de4.
+// A phone on its final percent, dictating a farewell in one breath.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
